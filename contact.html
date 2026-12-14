@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact BV Egg Farm — location map, directions, and enquiry form." />
+  <title>Contact | BV Egg Farm</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link" aria-label="BV Egg Farm home">
+        <img src="images/logo.jpeg" alt="BV Egg Farm logo" class="logo-img" />
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="quality.html">Quality</a></li>
+          <li><a href="about.html">Our Farm</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary" data-open-modal>Enquire Now</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="container">
+      <h1>Contact &amp; Location</h1>
+      <p>Find BV Egg Farm on the map or send us an enquiry — we reply as soon as we can.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h3>B.V Egg Farms</h3>
+        <p><strong>Wholesale &amp; Retail</strong></p>
+        <ul>
+          <li><strong>Address:</strong> Jai Surya Patnam, Nadargul (V), Balapur (M), Telangana</li>
+          <li><strong>Phone:</strong></li>
+        </ul>
+        <ul class="contact-phone-list">
+          <li><a href="tel:+919848885645">9848885645</a></li>
+          <li><a href="tel:+917075965645">7075965645</a></li>
+        </ul>
+        <ul>
+          <li><strong>Map:</strong> Use the embedded map for turn-by-turn directions</li>
+          <li><strong>Hours:</strong> Morning to evening — please call before visiting the farm</li>
+        </ul>
+        <p style="margin-top: 1.25rem;">
+          For prices, availability, and delivery, message us on WhatsApp or use the enquiry form (opens WhatsApp with your details).
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem;">
+          <a
+            class="btn btn-whatsapp"
+            href="https://wa.me/919848885645?text=Hello%20B.V%20Egg%20Farms%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+            target="_blank"
+            rel="noopener noreferrer"
+          >Chat on WhatsApp</a>
+          <button type="button" class="btn btn-primary" data-open-modal>Enquiry Form</button>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d952.4537444695842!2d78.55234492456451!3d17.27618401415108!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcba3dbb68bffbd%3A0xbd6388d70443918d!2sBV%20Egg%20Farm!5e0!3m2!1sen!2sin!4v1797068580147!5m2!1sen!2sin"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          title="BV Egg Farm on Google Maps"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <h2>Quick Enquiry</h2>
+        <p>Prefer a form? Click below — same popup as on every page.</p>
+      </div>
+      <p style="text-align: center;">
+        <button type="button" class="btn btn-primary" data-open-modal>Send Message</button>
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="images/logo.jpeg" alt="BV Egg Farm" class="footer-logo" />
+        <p>We look forward to serving you.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">Our Farm</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li>Jai Surya Patnam, Nadargul (V), Balapur (M)</li>
+          <li><a class="phone-link" href="tel:+919848885645">9848885645</a></li>
+          <li><a class="phone-link" href="tel:+917075965645">7075965645</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> BV Egg Farm. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="btn btn-primary fab-inquiry" data-open-modal aria-label="Open enquiry form">Enquire</button>
+
+  <div id="inquiry-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title">Enquiry Form</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="form-success" class="form-success">Thank you! Redirecting to WhatsApp…</p>
+        <p class="form-hint">Your details will open in WhatsApp so you can send the enquiry directly to our farm.</p>
+        <form id="inquiry-form">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone *</label>
+            <input type="tel" id="phone" name="phone" required autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="product">Product interest</label>
+            <select id="product" name="product">
+              <option value="">Select a product</option>
+              <option>Brown Eggs</option>
+              <option>Country Eggs</option>
+              <option>Natukodi / Chicks / Meat</option>
+              <option>Kadaknath</option>
+              <option>Quail Eggs / Birds</option>
+              <option>Ducks</option>
+              <option>Turkey</option>
+              <option>Rabbit</option>
+              <option>Bulk / Wholesale</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Your address, quantity needed, etc."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-whatsapp" style="width: 100%;">Send on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="js/main.js"></script>
+</body>
+</html>
